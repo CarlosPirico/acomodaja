@@ -20,11 +20,11 @@ import { TaxModule } from './modules/tax/tax.module';
 @Module({
   imports: [
     ConfigModule.forRoot({
-      isGlobal: true
+      isGlobal: true,
     }),
     TypeOrmModule.forRootAsync({
       imports: [ConfigModule],
-      useClass: DatabaseProvider
+      useClass: DatabaseProvider,
     }),
     UserModule,
     AuthModule,
