@@ -17,7 +17,7 @@ import { RatesModule } from './modules/rates/rates.module';
 import { RoomModule } from './modules/room/room.module';
 import { TaxModule } from './modules/tax/tax.module';
 import { PropertyModule } from './modules/property/property.module';
-import { PlataformsModule } from './modules/plataforms/plataforms.module';
+import { PlatformsModule } from './modules/platforms/platforms.module';
 
 @Module({
   imports: [
@@ -43,7 +43,7 @@ import { PlataformsModule } from './modules/plataforms/plataforms.module';
     RoomModule,
     TaxModule,
     PropertyModule,
-    PlataformsModule,
+    PlatformsModule,
   ],
 })
 export class AppModule {}
