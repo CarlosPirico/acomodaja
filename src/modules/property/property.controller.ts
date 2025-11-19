@@ -13,9 +13,22 @@ export class PropertyController {
     return this.propertyService.create(createPropertyDto);
   }
 
+  // @Get()
+  // findAll() {
+  //   return this.propertyService.findAll();
+  // }
+
   @Get()
-  findAll() {
-    return this.propertyService.findAll();
+  find() {
+    return [
+      {
+        name: 'CASA_JD',
+        description: 'Casa' },
+      {
+        name: 'APT_401',
+        description: 'Apartamemto'
+      }
+    ]
   }
 
   @Get(':id')
