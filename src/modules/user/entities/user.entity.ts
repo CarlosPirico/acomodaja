@@ -4,13 +4,13 @@ import { BaseEntity } from '@global/entity/base.entity';
 
 @Entity({ name: 'user' })
 export class User extends BaseEntity {
-  @Column({ name: 'name', type: 'varchar2' })
+  @Column({ name: 'name', type: 'varchar' })
   name: string;
 
-  @Column({ name: 'email', type: 'varchar2' })
+  @Column({ name: 'email', type: 'varchar' })
   email: string;
 
-  @Column({ name: 'password', type: 'varchar2', select: false })
+  @Column({ name: 'password', type: 'varchar', select: false })
   password: string;
 
   @BeforeInsert()

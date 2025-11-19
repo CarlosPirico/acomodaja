@@ -1,5 +1,8 @@
 import { Controller, Get, Post, Put, Delete, Param, Body, Query } from '@nestjs/common';
 import { CurrencyService } from './currency.service';
+import { ApiExcludeController } from '@nestjs/swagger';
+
+@ApiExcludeController()
 
 @Controller('currency')
 export class CurrencyController {

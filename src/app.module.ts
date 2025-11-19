@@ -14,8 +14,10 @@ import { InventoryModule } from './modules/inventory/inventory.module';
 import { InvoiceModule } from './modules/invoice/invoice.module';
 import { PaymentModule } from './modules/payment/payment.module';
 import { RatesModule } from './modules/rates/rates.module';
-import { RoomTypeModule } from './modules/room-type/room-type.module';
+import { RoomModule } from './modules/room/room.module';
 import { TaxModule } from './modules/tax/tax.module';
+import { PropertyModule } from './modules/property/property.module';
+import { PlataformsModule } from './modules/plataforms/plataforms.module';
 
 @Module({
   imports: [
@@ -38,8 +40,10 @@ import { TaxModule } from './modules/tax/tax.module';
     InvoiceModule,
     PaymentModule,
     RatesModule,
-    RoomTypeModule,
+    RoomModule,
     TaxModule,
+    PropertyModule,
+    PlataformsModule,
   ],
 })
 export class AppModule {}

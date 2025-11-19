@@ -1,5 +1,8 @@
 import { Controller, Get, Post, Put, Delete, Param, Body, Query } from '@nestjs/common';
 import { TaxService } from './tax.service';
+import { ApiExcludeController } from '@nestjs/swagger';
+
+@ApiExcludeController()
 
 @Controller('tax')
 export class TaxController {

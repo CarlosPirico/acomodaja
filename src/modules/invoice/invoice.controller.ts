@@ -1,5 +1,8 @@
 import { Controller, Get, Post, Put, Delete, Param, Body, Query } from '@nestjs/common';
 import { InvoiceService } from './invoice.service';
+import { ApiExcludeController } from '@nestjs/swagger';
+
+@ApiExcludeController()
 
 @Controller('invoice')
 export class InvoiceController {

@@ -1,6 +1,8 @@
 import { Controller, Get, Post, Put, Delete, Param, Body, Query } from '@nestjs/common';
 import { AvailabilityService } from './availability.service';
+import { ApiExcludeController } from '@nestjs/swagger';
 
+@ApiExcludeController()
 @Controller('availability')
 export class AvailabilityController {
   constructor(private readonly service: AvailabilityService) {}

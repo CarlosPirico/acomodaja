@@ -1,5 +1,8 @@
 import { Controller, Post, Body } from '@nestjs/common';
 import { CustomerService } from './customer.service';
+import { ApiExcludeController } from '@nestjs/swagger';
+
+@ApiExcludeController()
 
 @Controller('customer')
 export class CustomerController {

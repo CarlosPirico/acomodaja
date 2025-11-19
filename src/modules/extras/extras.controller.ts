@@ -1,5 +1,8 @@
 import { Controller, Get, Post, Put, Delete, Param, Body, Query } from '@nestjs/common';
 import { ExtrasService } from './extras.service';
+import { ApiExcludeController } from '@nestjs/swagger';
+
+@ApiExcludeController()
 
 @Controller('extras')
 export class ExtrasController {
