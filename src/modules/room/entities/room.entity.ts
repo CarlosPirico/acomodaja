@@ -18,7 +18,7 @@ export class Room extends BaseEntity {
   capacity: number;
 
   @Column({ name: 'price_per_night', type: 'integer' })
-  pricePerNight: number;
+  pricePerNight: number;// price per person
 
   @Column({ name: 'active', type: 'boolean', default: true })
   active: boolean;

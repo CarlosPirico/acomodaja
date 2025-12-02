@@ -12,7 +12,7 @@ export class PropertyService {
   ) {}
 
   async create(createPropertyDto: CreatePropertyDto): Promise<Property> {
-    const property = this.propertyRepository.create(createPropertyDto);
+    const property = this.propertyRepository.create({...createPropertyDto, active: true});
     return await this.propertyRepository.save(property);
   }
 

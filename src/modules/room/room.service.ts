@@ -25,7 +25,7 @@ export class RoomService {
       );
     }
 
-    const room = this.roomRepository.create(createRoomDto);
+    const room = this.roomRepository.create({ ...createRoomDto, active: true });
     return await this.roomRepository.save(room);
   }
 
